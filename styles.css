@@ -1,11 +1,11 @@
 /* ============ TENANG DI TENGAH RIBUT — Worksheet App (shared) ============
-   Tema Edisi Premium 2026 — padan dengan ebook:
+   Tema Edisi Premium 2027 — padan dengan ebook:
    - Latar cream warm (#FAF4E6)
    - Tajuk besar serif Playfair Display navy
    - Section: pill badge "BAHAGIAN A" navy gelap + tajuk serif + coral underline
    - Note callout: bg navy gelap + teks cream italic
    - Reflection box: bg cream lembut + label uppercase letter-spaced
-   - Edition bar top: "Edisi Premium · 2026" italic coral
+   - Edition bar top: "Edisi Premium · 2027" italic coral
 ============================================================================ */
 :root{
   /* Navy palette */
@@ -100,7 +100,7 @@ body.nav-open .sidebar{transform:translateX(0);}
 .wrap{max-width:780px;margin:0 auto;padding:18px;padding-bottom:40px;}
 
 /* ---------- Worksheet header ---------- */
-/* Edition top bar — "Edisi Premium · 2026" left | "Tenang Di Tengah Ribut · Worksheet" right */
+/* Edition top bar — "Edisi Premium · 2027" left | "Tenang Di Tengah Ribut · Worksheet" right */
 .edition-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;
   font-style:italic;color:var(--coral);font-size:13px;font-family:var(--sans);font-weight:500;
   padding:14px 4px 14px;letter-spacing:.2px;border-bottom:1px solid rgba(221,208,176,.5);
@@ -446,7 +446,7 @@ input[type=range]{flex:1;accent-color:var(--teal);height:6px;}
   .gate-sub{font-size:13.5px;}
 }
 
-/* ===================== RUMAH (Landing) — Edisi Premium 2026 ===================== */
+/* ===================== RUMAH (Landing) — Edisi Premium 2027 ===================== */
 .hero-card{position:relative;background:var(--navy-deep);color:var(--cream-pale);
   border-radius:6px;padding:48px 38px 42px;overflow:hidden;
   border:none;margin-top:6px;

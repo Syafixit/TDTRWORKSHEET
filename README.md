@@ -51,7 +51,7 @@ Web app ini direka dengan privasi sebagai keutamaan:
 
 ## 🌱 Lesen
 
-Hak cipta © 2026 Tenang Di Tengah Ribut. Worksheet ni sebahagian dari ebook
+Hak cipta © 2027 Tenang Di Tengah Ribut. Worksheet ni sebahagian dari ebook
 "Tenang Di Tengah Ribut" — Panduan Praktikal Pengurusan Stres & Kecemasan
 untuk Rakyat Malaysia.
 

@@ -53,7 +53,7 @@
       `<div class="ws-date"><label>Tarikh</label><input type="date" data-k="meta_tarikh" min="2026-01-01" max="2030-12-31"></div>`;
     const editionBar = w.hideHeader ? "" : `
       <div class="edition-bar">
-        <span class="left">Edisi Premium · 2026</span>
+        <span class="left">Edisi Premium · 2027</span>
         <span class="right">Tenang Di Tengah Ribut · Worksheet</span>
       </div>`;
     const header = w.hideHeader ? "" : `
